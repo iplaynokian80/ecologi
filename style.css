@@ -1,0 +1,232 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    font-family: "Nunito", sans-serif;
+}
+.bg{
+    width: 100%;
+    height: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    object-fit:cover ;
+    object-position: top;
+    filter: hue-rotate(210deg);
+    opacity: 0.1;
+    z-index: -1;
+}
+.menu {
+    background: white;
+    box-shadow: 1px 1px 20px #aaa;
+    display: flex;
+    flex-direction: column;
+    width: 80px;
+    height: 100%;
+    position: fixed;
+    left: 0;
+    top: 0;
+    z-index: 1000;
+    align-items: center;
+}
+.logo {
+    text-align: center;
+    margin-top: 20px;
+    color: #a5b1fe;
+    text-decoration: none;
+}
+.nav {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    height: 300px;
+}
+.nav-item img{
+    transition: 0.5s;
+
+}
+.nav-item:hover{
+    background: #e5ffe5;
+}
+.nav-item:hover img {
+    transform: translateX(50%) rotate(10deg);
+}
+.menu img{
+    width: 40px;
+
+}
+.header {
+    padding-left: 90px;
+}
+.header-title {
+    width: 300px;
+    background: white;
+    box-shadow: 0 5px 10px #4b4b4b;
+    margin: 0 auto;
+    text-align: center;
+    padding: 20px 0;
+    border-radius: 0 0 10px 10px;
+    color: #9fb9fe;
+
+}
+.header-content {
+    display: flex ;
+    height: 350px;
+    margin: 100px 0;
+    background: white;
+}
+.header-left {
+    width: 50%;
+    background: url('images/intro2.jpg') center/cover no-repeat;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 0 20px 20px 0;
+}
+.header-left p{
+    font-weight: 700;
+    font-size: 32px;
+}
+.header-right {
+    width: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.header-list {
+    display: flex;
+    list-style:none ;
+    justify-content: space-around;
+    width: 100%;
+}
+.header-list-item {
+    background:#e4fee4 ;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-weight: 700;
+}
+.plant{
+    padding-left: 90px;
+    margin-bottom: 100px;
+}
+.section-title{
+    text-align: center;
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+.section-title img{
+    height: 25px;
+    margin-left: 10px;
+}
+.plant-gallery {
+    list-style: none;
+    display: flex;
+    justify-content: space-around;
+}
+.plant-gallery-item {
+    position: relative;
+    width: 300px;
+    height: 500px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.plant-gallery-item img{
+    width: 300px;
+    height: 500px;
+    object-fit: cover;
+    border-radius: 20px;
+    position: absolute;
+    z-index: -1;
+}
+.plant-gallery-item p{
+    background: rgba(255, 255, 255, .7);
+    width: fit-content;
+    padding: 10px;
+    border-radius: 20px;
+}
+.about {
+    padding-left: 90px;
+    margin-bottom: 100px;
+}
+.about-container {
+    display: flex;
+    list-style: none;
+}
+.about-item {
+    width: 33.33%;
+    height: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-weight: 700;
+    font-size: 24px;
+}
+.about-intenet {
+    background: url("images/internet.jpg") center/cover no-repeat;
+}
+.about-events {
+    background: url("images/events.jpg") center/cover no-repeat;
+}
+.about-friends {
+    background: url("images/friends.jpg") center/cover no-repeat;
+}
+.reсycle {
+    margin-bottom: 100px;
+    padding-left: 90px;
+}
+.recycle-container {
+    display: flex;
+    height: 350px;
+    background: #fff;
+}
+.recycle-left {
+    background: url("images/land0.jpg") center/cover no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 0 20px 20px 0;
+    width: 50%;
+}
+.recycle-right {
+    width: 50%;
+    text-align: center;
+    padding: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.recycle-left img{
+    height: 30%;
+}
+.sign-up {
+    margin-bottom: 100px;
+    padding-left: 90px;
+    text-align: center;
+}
+.section-title {
+}
+.sign-up-form input {
+    width: 60%;
+    margin-bottom:30px ;
+    padding: 10px;
+}
+.sign-up-btn img{
+    height: 30px;
+}
+.sign-up-btn{
+    display: block;
+    margin: auto;
+    border: none;
+    outline: none;
+    box-shadow: 0 5px 10px #4b4b4b;
+    background: #fff;
+    border-radius: 50px;
+    padding: 10px 30px;
+    font-size: 20px;
+}
+
+
+
